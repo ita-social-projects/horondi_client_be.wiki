@@ -33,6 +33,17 @@
 > 6. In opened `Create API Key box` fill `API Key Name` and select `Full access` radio-button in `API Key Permissions` then push `Create and view`
 > 7. Voila, the API Key is on the screen, copy it and paste to `.env` file as SENDGRID_API_KEY value
 * CURRENCY_API_URL:
+> 1. Sign-up free account in sign-up page on [openexchangerates website](https://openexchangerates.org/signup/free)
+> 2. Go to [App ID page](https://openexchangerates.org/account/app-ids)
+> 3. Copy current APP ID that is created automatically after signing-up
+> 4. Copy it and paste in `.env` file instead `###YOUR_CURRENCY_API_KEY###` to `CURRENCY_API_URL` value.
+* PAYMENT_SECRET and PAYMENT_MERCHANT_ID:
+> 1. Sign-up in sign-up page on [fondy.io website](https://portal.fondy.eu/mportal/#/account/registration)
+> 2. Go to [settings page](https://portal.fondy.eu/mportal/#/settings)
+> 3. Tap on `Technical settings`(chemical bulb icon) of the test application that creates automatically after signing up.
+> 4. Copy `Merchant ID:` value and pastе it to `.env` file as value of `PAYMENT_MERCHANT_ID`
+> 5. Copy `Payment key:` value and pastе it to `.env` file as value of `PAYMENT_SECRET`
+* NOVA_POSHTA_API_KEY:
 > 1. 
 > 1.
 > 1.
