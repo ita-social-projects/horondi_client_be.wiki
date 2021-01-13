@@ -20,7 +20,10 @@
 > 8. `REACT_APP_GOOGLE_CLIENT_ID`=Pass here your own google API key! 
 
 ## Step 4: Run project
-* `npm start` (run in terminal to run our project)**
+* `npm run docker-db-start` (run in terminal to start database container)
+* launch Docker Desktop (ensure your container is there and it is running)
+* `npm run restore-db` (if you start not firstly - skip this step)
+* `npm run start` (to start project)
 ***
 
 ### **How to get API keys for contributing
