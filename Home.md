@@ -22,8 +22,8 @@
 ## Step 4: Run project
 * `npm run docker-db-start` (run in terminal to start database container)
 * launch Docker Desktop (ensure your container is there and it is running)
-* `npm run restore-db` (if you start not firstly - skip this step)
-* `npm run start` (to start project)
+* `npm run restore-db` (run in terminal to restore databse. If you start not firstly - skip this step)
+* `npm run start` (run in terminal to start project)
 ***
 
 ### **How to get API keys for contributing
