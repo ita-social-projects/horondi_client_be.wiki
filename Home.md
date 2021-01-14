@@ -2,7 +2,7 @@
 ***
 ## It is our guide how to start the project:
 ## Step 1: Clone repository
-* `git clone` https://github.com/ita-social-projects/horondi_client_be.git
+* `git clone https://github.com/ita-social-projects/horondi_client_be.git`
 * `git checkout development` (checkout to development branch)
 * `git checkout -b features` (create your working branch)
 ## Step 2: Setup packages
