@@ -9,7 +9,7 @@
 * `npm install` (run in terminal to install all dependencies)
 ## Step 3: Setup environment
 * create `.env` file in the root of `horondi-client-fe` folder and paste in it the whole content from `.env.example` file.
-* Change next values in “.env” file**:
+* Change next values in “.env” file:
 > 1. `MAIL_USER`=Pass here your email!
 > 2. `MAIL_PASS`=Pass here your email password!
 > 3. `SENDGRID_API_KEY`=Pass here your own sendgrid APIkey!
@@ -26,17 +26,17 @@
 * `npm run start` (run in terminal to start project)
 ***
 
-### **How to get API keys for contributing
+### How to get API keys for contributing*
 * SENDGRID_API_KEY:
-> 1. Sign-up into sign-up page on [sendgrid website](https://signup.sendgrid.com/)
+> 1. Sign-up into sign-up page on [Sendgrid website](https://signup.sendgrid.com/)
 > 2. Fill required information at next `Tell Us About Yourself` page
-> 3. Log-in to sendgrid website:
-> 4. Go to api-keys [setting page](https://app.sendgrid.com/settings/api_keys)
+> 3. Log-in to Sendgrid website:
+> 4. Go to API-keys [setting page](https://app.sendgrid.com/settings/api_keys)
 > 5. Push `Create API-Key` button
 > 6. In opened `Create API Key box` fill `API Key Name` and select `Full access` radio-button in `API Key Permissions` then push `Create and view`
 > 7. Voila, the API Key is on the screen, copy it and paste to `.env` file as SENDGRID_API_KEY value
 * CURRENCY_API_URL:
-> 1. Sign-up free account in sign-up page on [openexchangerates website](https://openexchangerates.org/signup/free)
+> 1. Sign-up free account in sign-up page on [Openexchangerates website](https://openexchangerates.org/signup/free)
 > 2. Go to [App ID page](https://openexchangerates.org/account/app-ids)
 > 3. Copy current APP ID that is created automatically after signing-up
 > 4. Copy it and paste in `.env` file instead `###YOUR_CURRENCY_API_KEY###` to `CURRENCY_API_URL` value.
@@ -52,14 +52,22 @@
 > 3. Create new API key using `СТВОРИТИ КЛЮЧІ` button
 > 4. Copy your new key and paste in `.env` file as `NOVA_POSHTA_API_KEY` value
 * REACT_APP_GOOGLE_CLIENT_ID:
-> 1. Sign-in to google developers console [website](https://console.developers.google.com/)
-> 2. Go to settings page:
-> 3. Push “Select a project” button and than “NEW PROJECT” button 
-> 4. Fill “Project name” and push “Create” button
-> 5. Goto OAuth setting page “OAuth consent screen”
-> 6. Create new OAuth in your new project
-> 7. In the next `Edit app registration` screen, fill requirement fields
-> 8. At the next `Scopes` stage just push `SAVE AND CONTINUE` button
-> 9. Add next `Test users` stage add users, that allows to login to app.
-> 10. Push button  `+ ADD USERS`  and fill emails that allows to login to the app.
-> 11. Copy `Your Client ID` value and paste it to `.env` file as value of `REACT_APP_GOOGLE_CLIENT_ID`
+> 1. Sign-in to Google developers console [website](https://console.developers.google.com/)
+> 2. Push `Select a project` button and than `NEW PROJECT` button 
+> 3. Fill `Project name` and push `Create` button
+> 4. Go to `OAuth consent screen`
+> 5. Create new OAuth consent in your new project in `OAuth consent screen`, select `External` in `User Type`
+> 6. In the next `Edit app registration` screen, fill the required fields. Fill value - `http://localhost` in `Application home screen`
+> 7. At the next `Scopes` stage just push the `SAVE AND CONTINUE` button. 
+> 8. At the next `Test users” stage add users, that allow them to log-in to the app. Push the `+ ADD USERS` button and fill emails that will be used to login into the app
+> 9. Next stage - `Summary` stage, now just push the `BACK TO DASHBOARD` button
+> 10. The next step will be creating our OAuth client ID. Go to the `Credentials` menu, push the `CREATE CREDENTIALS` button, and select `OAuth client ID` in the dropdown menu
+> 11. Choose `Web application` item in `Application type` menu fill `Name` field and add next URIs to your` Authorised JavaScript origins` and same URIs to `Authorized redirect URIs`:
+> > * http://localhost 
+> > * http://localhost:3000
+> > * http://localhost:3001
+> > * http://localhost:5000
+> * Then push the “Create” button
+> 12. At the next pop-up window copy `Your Client ID` value and paste it to `.env` file as value of `REACT_APP_GOOGLE_CLIENT_ID`
+***
+## *-Here you can find our [video guide](https://youtu.be/3gxUp1qXaBw) how to get all `API-keys`
