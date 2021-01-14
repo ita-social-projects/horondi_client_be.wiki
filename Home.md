@@ -23,7 +23,7 @@
 * launch Docker Desktop
 * `npm run docker-db-start` (run in terminal to start database container)
 *  ensure your container is running at Docker Desktop
-* `npm run restore-db` (run in terminal to restore database. If you start a project firstly - you need to restore DB, **otherwise - skip this step**)
+* `npm run restore-db` (run in terminal to restore database. If you start a project firstly - you need to restore DB, **otherwise - skip this substep**)
 * `npm run start` (run in terminal to start the project)
 ***
 
