@@ -72,4 +72,4 @@ Push the `+ ADD USERS` button and fill emails that will be used to login into th
 > * Then push the `Create` button
 > 12. At the next pop-up window copy `Your Client ID` value and paste it to `.env` file as value of `REACT_APP_GOOGLE_CLIENT_ID`
 ***
-## *-Here you can find our [video guide](https://youtu.be/3gxUp1qXaBw) how to get all `API-keys`
+## *-Here you can find our [video guide](https://youtu.be/3gxUp1qXaBw) about how to get all `API-keys` and launch local environment
