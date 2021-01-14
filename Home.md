@@ -8,28 +8,28 @@
 ## Step 2: Setup packages
 * `npm install` (run in terminal to install all dependencies)
 ## Step 3: Setup environment
-* create `.env` file in the root of `horondi-client-fe` folder and paste in it the whole content from `.env.example` file.
+* create `.env` file in the root of `horondi-client-be` folder and paste in it the whole content from `.env.example` file.
 * Change next values in “.env” file:
 > 1. `MAIL_USER`=Pass here your email!
 > 2. `MAIL_PASS`=Pass here your email password!
-> 3. `SENDGRID_API_KEY`=Pass here your own sendgrid APIkey!
+> 3. `SENDGRID_API_KEY`=Pass here your own SendGrid API key!
 > 4. `CURRENCY_API_URL`=Edit this URL and pass your own app_id into it!
 > 5. `PAYMENT_SECRET`=Pass here your own fondy secret!
 > 6. `PAYMENT_MERCHANT_ID`=Pass here your own fondy merchant id!
 > 7. `NOVA_POSHTA_API_KEY`= Pass here your own nova poshta API key!
-> 8. `REACT_APP_GOOGLE_CLIENT_ID`=Pass here your own google API key! 
+> 8. `REACT_APP_GOOGLE_CLIENT_ID`=Pass here your own Google Client ID URL! 
 
 ## Step 4: Run project
 * `npm run docker-db-start` (run in terminal to start database container)
 * launch Docker Desktop (ensure your container is there and it is running)
-* `npm run restore-db` (run in terminal to restore databse. If you start not firstly - skip this step)
+* `npm run restore-db` (run in terminal to restore database. If you start a project firstly - you need to restore DB, otherwise - skip this step)
 * `npm run start` (run in terminal to start project)
 ***
 
 ### How to get API keys for contributing*
 * SENDGRID_API_KEY:
-> 1. Sign-up into sign-up page on [Sendgrid website](https://signup.sendgrid.com/)
-> 2. Fill required information at next `Tell Us About Yourself` page
+> 1. Sign-up into sign-up page on [SendGrid website](https://signup.sendgrid.com/)
+> 2. Fill in the required information on the next “Tell Us About Yourself” page
 > 3. Log-in to Sendgrid website:
 > 4. Go to API-keys [setting page](https://app.sendgrid.com/settings/api_keys)
 > 5. Push `Create API-Key` button
